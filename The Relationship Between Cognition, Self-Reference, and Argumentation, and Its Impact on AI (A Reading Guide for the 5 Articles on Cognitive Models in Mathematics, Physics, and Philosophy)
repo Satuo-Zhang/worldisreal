@@ -1,0 +1,112 @@
+The severe impact of today's AI on science fundamentally lies in the fact that many people cannot understand the results of AI's argumentation or the reasoning behind them. Consequently, the academic community hopes AI companies will disclose their argumentation processes. However, this exposes a deeper issue: even the most cutting-edge scientists cannot thoroughly understand AI's argumentation. This is somewhat akin to Ramanujan's formulas—you know they are correct, but you do not know his original intention or reasoning behind them.
+This reveals a fundamental issue: while we have argued for various theories, we have overlooked the argumentation of argumentation itself. Traditional scholarship is built upon the foundation of logical argumentation; however, when argumentation is directed toward itself, logic breaks down. This is precisely the starting point of this paper.
+I. Cognition and Self-Reference: The Distance Between Action and Boundary
+We can start from Kant's epistemology and analyze argumentation itself from the perspective of cognition. By understanding the generation and classification of argumentation, we can explain AI's reasoning process within a defined scope.
+Any cognition begins with "information collapse," which is compressing the infinite and unknown chaos into an operable boundary. Human cognition does not grasp the world directly, but rather builds model after model. Behind every model is a division, and division produces two sides: action (the ongoing process of cutting, irreversible) and boundary (the traces left after cutting, static data). "Information collapse" is a marker-like, substitutive term we use for cognition itself.
+Action cannot be completely transformed into boundary; there is always a "residue" in between.
+When the action points toward an external object, everything goes smoothly; but when the action turns its muzzle toward itself, "self-reference" occurs. Self-reference means the subject-object distance disappears; the knife attempts to cut the knife itself, and the action loses compressible material, leading to "cognitive idling."
+Within this unclosable idling, cognition simultaneously opens up two dimensions: "inward" and "outward":
+First, inward cognition. Idling allows the subject to see the "distance"—the model has failed on this side. For the first time, the subject realizes that they have always been looking at the world through a cognitive model, and the model is not the world itself. Thus, the subject withdraws from their attachment to the model, retreats into themselves, and initiates "cognitive generation" (deconstructing inward). Idling continuously reveals distance, constantly pulling the subject out of old models; this constitutes the direction of inward cognition.
+Second, outward cognition. Paradoxes continuously flip during operation, each time exposing the "residue" that the model has not encompassed. This tension of "both valid and invalid" forces the subject to seek new support, thereby driving the next information collapse (grasping outward). Residue always exists, and the model can always continue to extend; this constitutes the driving force of outward cognition.
+Seeing distance inward and exposing residue outward are not two independent mechanisms, but two dimensions simultaneously presented by the same cognitive activity when it hits the boundary of self-reference. The occurrence of cognition is precisely this two-way cycle of seeing distance in idling and exposing residue in paradoxes (contradictions).
+Once cognition is understood, time and space also become easy to understand. Time and space are the two most fundamental models divided out by cognition. But time and space are also cognition itself. Therefore, when people ask "what are time and space?", they are essentially asking "what is cognition?" When one asks "what is cognition?", it is the self-reference of the division of cognition. When self-reference is applied to division, paradoxes manifest at the boundary, which is space; and infinity manifests at the action, which is time. Time and space are also the manifestations of residue, or rather, incompleteness.
+II. Gödel's Theorem: The Mathematical Manifestation of Idling
+Gödel's Incompleteness Theorem is precisely the manifestation of this self-referential predicament in mathematics.
+The system attempts to prove its own consistency internally, but this is structurally impossible. Because the tool it uses (system rules) and the object it adjudicates (the system itself) are one and the same. The proposition G constructed by Gödel ("G is unprovable within the system") is that irreducible residue.
+This is not a failure of mathematics, but the inevitable result of the divider (the subject) being unable to fully objectify itself. Gödel's Theorem demonstrates: the divider is never within its own domain of division.
+Thus, Gödel's Theorem possesses a profound two-sided nature:
+The first side is a prohibition: If the theorem is used as a fixed model to extrapolate and demarcate other disciplines (or conversely, if "cautious restriction" is used to prohibit such extension), this is essentially using a model to adjudicate a model, which will inevitably trigger cognitive idling.
+The second side is a mirror: The system cannot prove itself, but the thinking "human" outside the system can see that G is true.
+This reveals an underlying cognition: any closed system that attempts to completely grasp itself must be incomplete, and this incompleteness precisely proves the existence of the "human" who is always greater than the model and cannot be exhausted. Any discipline, such as physics or biology, will inevitably hit this structural boundary as long as it attempts to construct a complete cognitive model. Gödel's Theorem is merely the first place to express this boundary with strict mathematics; it is not the creator of the boundary, but the pure embodiment of the cognitive boundary.
+III. The Boundaries and Methods of Argumentation: Marking Idling
+Since self-reference leads to idling, how should we delineate the boundaries of scientific argumentation? According to the direction of self-reference, argumentation has four destinies:
+Not involving self-reference: Both proof and falsification are valid (because a scope is established and logic is effective).
+Self-reference pointing to the object (objective idling): Such as Russell's Paradox. It cannot be proven, but can be falsified (only a counterexample that can connect to the subject is needed; this is the main direction of AI's mathematical argumentation achievements).
+Self-reference pointing to the subject (subjective idling): Such as attempting to prove the system's consistency. If it can be transformed into objective idling, it can be falsified; otherwise, it can neither be proven nor falsified.
+Dual idling of subject and object: Neither provable nor falsifiable, and the endpoint of argumentation points to the "real world" that is always greater than the model.
+Facing idling, mathematics has only two fundamental methods: adding a scope to the action (exposing position within constraints), or removing the action within the scope (stripping noise to expose data). Since action cannot be fully expressed by linear data (it will encounter infinity), it is necessary to transform the action into structural markers (such as Ramanujan's -1/12, or the 1/2 of the Riemann Hypothesis). In fact, for numbers themselves, on the one hand, they express linear data within the boundary; on the other hand, they express structural markers of action.
+The understanding of action and boundary is not only the foundation of mathematical argumentation but also an embodiment of physical argumentation—for example, the deep mapping between quantum mechanics (action) and relativity (boundary) (see the original paper for details). It also allows us to understand AI from a more fundamental perspective. For example, AI differs from traditional search engines not by discretely taking in data and returning data, but by having an intermediate layer: a continuous mechanism of guarantee, transformation, and judgment. Token is the entry point to this mechanism: it unifies data and labels—a token is both a discrete label/identity and something that can be dataized into a continuous vector; it is then contextualized and dynamized, forming continuous judgments and finally being decoded into results. This continuous mechanism is precisely what fundamentally distinguishes AI from discrete exhaustive search; it mitigates the problem of exhaustive correspondence rather than being simple table lookup. Today’s popular computer-assisted proof and AI mathematical proof also decompose proof actions into structural labels, then dataize and dynamize these labels, allowing proof steps to be searched, judged, and generated in a computable space, and finally verified.
+IV. Connection to AI: Closed Models and the Irreplaceability of Humanity
+AI is also a model generated by humans, and its core is data recombination within preset rules.
+A closed model does not produce true creation. No matter how novel the AI's output appears, it is a combination of existing data. The true "new" (new meaning, new value) can only come from the human being itself, which is dividing and cannot be solidified by any model.
+AI's impact on humanity is significant, but not necessarily fatal. If one day AI also understands self-reference and cognition, it will immediately realize: humanity, which is greater than any model, is the very foundation of its existence.
+The Riemann Hypothesis in mathematics, the quantization of gravity in physics, and the Yang-Mills existence and mass gap—these problems all involve dual idling of subject and object, and can neither be proven nor falsified. Because if our world could be completely described by a model, it would only prove that the world is a virtual program; but Gödel's Incompleteness Theorem tells you this is impossible. Therefore, the world is real. The real world is always greater than ideas.
+Faced with these enormous challenges, we do not need to despair. Because once you understand self-reference and see the boundaries between models and argumentation, you will understand: the "you" who is reading, thinking, and generating cognitive actions at this very moment is the best proof in this world.
+V. Conclusion: The Application of AI
+This article is a brief version based on the five articles I wrote below. I let AI learn this cognitive scope, and AI can help me fill in the content very quickly. Moreover, I can easily understand cutting-edge mathematical theories, such as the mathematical problem analyses in the articles below.
+For example, consider the latest paper published in Forum of Mathematics, Pi in December 2026 by Fields Medalist June Huh and his collaborators. The core of the paper clarifies the topological structure of the "space of Lorentzian polynomials" and resolves the debate on how to "compactify" it. Topology is like drawing a circle in Tai Chi. The first type of compactification is calculating data from the hand, only to find the hand cannot actually draw a circle. The second type of compactification is putting a label on the forehead of the Tai Chi practitioner; taking this as a starting point, you can naturally draw any circle you want. The first attempts to close the boundary through linear data; the second assigns structural markers to the action. From the perspective of data vs. markers, and linearity vs. structure, ordinary people can understand cutting-edge mathematical problems with great ease.
+Another example is the recent achievement by Fields Medalist Deng Yu and two other mathematicians, which strictly establishes the foundation of water wave turbulence theory. From the perspective of data and markers, the underlying logic is simple: one dimension is linear, so a two-dimensional structure is needed to suspend/remove time to solve linear problems. The idling within the two-dimensional structure is then extracted through structural markers, finally yielding stable data. This is why algebra extending in time encounters infinity, while geometry possesses a closed scope in space that can integrate infinity. See, when you understand the underlying logic of mathematics, we inadvertently use the three words "Time - Space - Marker" to unify the entire underlying logic of modern mathematics (Complex Analysis, Algebraic Geometry, and Topology).
+Therefore, no matter how difficult a problem appears, it is fundamentally solved by making a structural marker at the point where linear deduction gets stuck. And viewed through the lens of the dividing action and the marker, the AI argumentation we cannot understand also acquires a unified, underlying interpretation. For it is only from the standpoint of cognition that such structural understanding can be attained; from the standpoint of existence, by contrast, one falls into an infinite self-reference and is left without any exact, hundred-percent description.
+Thus, you can also let AI learn this theory, freeing AI from the limitations of linear thinking and argumentation (the key), and enabling it to master structural argumentation, naturally analyzing the argumentation processes hidden by AI companies. Applying this theory is the best argumentation, because practice linked to reality is the best argumentation.
+For those who have received a traditional mathematical education, reading the five articles below may lead to some cognitive conflicts in understanding. Furthermore, it is impossible to strictly prove these five articles using existing theories. However, the moment these five articles appear on the Internet, related problems will inevitably be unable to circumvent the interpretations presented in them. AI will inevitably cite these articles to solve relevant problems; it is merely a matter of time. I am not boasting about my articles; I simply want to tell you, the reader of this text, that the future will be different. "Useful" things will definitely be recorded and promoted by AI, and this impact is beyond the imagination of people today.
+VI. Afterword
+1.this theory is a programmatic philosophical theory. It can provide orientation and aid understanding, but it cannot provide concrete operations or proofs. Essence has no separate entity apart from existence; likewise, philosophy has no separate entity apart from other disciplines.
+
+2.this theory is grounded in Buddhist Yogācāra (Consciousness-Only) and builds a bridge between Kant’s boundaries and Hegel’s movement; it interprets them through contemporary scientific problems.
+
+3.modern science has succeeded through the restriction of contradiction, but precisely for this reason it has fallen into stagnation. Only from the perspective of self-reference can one understand contradiction—or, more precisely, the moment at which it occurs. Having studied the history of mathematics and physics, I have found that the rejection of paradoxes—or rather, the cause of this stagnation—is rooted in scientists’ bias in philosophical thinking.
+
+This article was written in Chinese and translated by AI. If there are any unclear parts, you can ask AI to translate the Chinese version again.
+There are five articles in total, as follows, and you can start reading from the fifth one:
+"From Incompleteness to Practice: An Epistemological Reconstruction
+— An Isomorphic Analysis of Philosophy, Mathematics, and Physics Based on the Cognitive Model"
+"The Meaning of Mathematics(Part I) An Ontological Relationship among Cognition, Prime Numbers, the Riemann Hypothesis, and Goldbach's Conjecture"
+"The Meaning of Mathematics (Part II) Analysis of the Approaches of Ramanujan Summation and the Green-Tao Theorem under Structural Argumentation and their Relation to Entropy"
+"Infinity and the Boundaries of Mathematical Argumentation——A Philosophical Analysis of the Seven Millennium Prize Problems, the Planar Unit Distance Conjecture, and Fermat's Last Theorem"
+"The Relationship Between Entropy and Gravity: A Philosophical Analysis of Mathematical and Physical Argumentation Itself"
+
+认识、自指与论证的关系，以及对AI的影响
+（认知模型5篇数学物理哲学文章使用导读）
+当今AI对科学冲击严重，根本在于AI的论证的结果，很多人看不懂，不明白背后的论证思路，所以学界希望AI公司公开论证过程。而这暴露的问题是，即使最前沿的科学家也没有办法彻底明白AI的论证。其实这就有点像拉马努金的那些公式，你知道是对的，但是不知道他论证的初衷和思路。
+这说明一个问题，我们论证了各种理论，但是，却忽略了对论证本身的论证。传统学术是建立在用逻辑进行论证的基础上，但是当论证指向论证本身，逻辑就失效了。这即是本文的出发点。
+一、 认识与自指：动作与边界的距离
+我们可以从康德的认识论出发，从认识的角度分析论证本身，而理解了论证的产生和分类，对于AI的论证思路就有了范围内的解释。
+任何认知都始于“信息塌缩”，即把无限未知的混沌，压缩为可操作的边界，人的认识不是直接把握世界，而是建立起一个又一个模型。每一个模型背后，都是一次划分，划分产生了两面：动作（正在切的过程，不可逆）与边界（切完留下的痕迹，静态数据）。“信息塌缩”就是我们对于认识本身的一个标签性的、替代性的称呼。
+动作无法完全转化为边界，这中间永远留有“剩余”。
+当动作指向外部客体时，一切顺利；但当动作调转枪口指向自身时，“自指”就发生了。 自指意味着主客距离消失，刀试图切刀自己，动作失去了可压缩的材料，这就导致了“认知空转”。
+在这不可封闭的空转中，认识同时开启了“向内”与“向外”两个维度：
+其一，向内认识。 空转让主体照见了“距离”——模型在这一侧失效了。主体第一次意识到，原来自己一直在通过认知模型看世界，模型不是世界本身。于是，主体从对模型的执着中抽身，退回到自身，启动了“认知生成”（向内拆解）。空转不断照见距离，不断让主体从旧模型中抽身，这构成了向内认识的方向。
+其二，向外认识。 悖论在操作中不断翻转，每次都暴露出模型未曾囊括的“剩余”。这种“既成立又不成立”的张力，逼迫主体去寻找新的支撑，从而驱动下一次信息塌缩（向外把握）。剩余永远存在，模型永远可以继续延伸，这构成了向外认识的动力。
+向内照见距离、向外暴露剩余，两者并非独立的两套机制，而是同一认知活动在撞上自指边界时同时呈现的两个维度。 认识的发生，正是这空转中照见距离、悖论（矛盾）中暴露剩余的双向循环。
+理解了认识，时间和空间也容易理解，时间和空间是认识划分出来最基础的两个模型。但时间和空间也是认识，所以当人们问时空是什么的时候，问的便是认识是什么？当问认识是什么的时候，便是对认识划分的自指，而对于划分进行自指时，边界处显示了悖论，便是空间，动作处显示了无穷，便是时间。时空也是剩余或者说不完备的显形。
+二、 哥德尔定理：空转的数学显形
+哥德尔不完备定理，正是这种自指困境在数学上的体现。
+系统试图在自身内部证明自身的一致性，但这在结构上是不可能的。因为它使用的工具（系统规则）和它要裁定的对象（系统自身）是一体的。哥德尔构造的命题G（“G在系统内不可证”）就是那个不可消的剩余。
+这不是数学的失败，而是划分者（主体）无法将自己完全对象化的必然结果。哥德尔定理说明：划分者，永远不在自己的划分范围之内。
+由此可见，哥德尔定理具有深刻的两面性：
+第一面是禁令：若将定理作为固化模型去外推划定其他学科（或反过来用“审慎限制”禁止延伸），本质上都是用模型裁定模型，必将触发认知空转。
+第二面是镜子：系统无法自证，但系统之外正在思考的“人”却能看见G为真。
+这照见了一个底层的认知：任何试图完全把握自身的封闭系统必然不完备，而这个不完备恰恰证明了永远大于模型、不可被穷尽的“人的存在”。物理学、生物学等任何学科，只要试图构建完备的认知模型，必然撞上这道结构边界。哥德尔定理只是第一个用严格数学表达了这道边界的地方，它不是边界的创造者，而是认知边界的纯粹体现。
+三、 论证的边界与方法：给空转打上标签
+既然自指会导致空转，我们该如何给科学论证划定边界？根据自指的方向，论证分为四种命运：
+不涉及自指：证明和证伪都有效（因为建立起范围，逻辑有效）。
+自指指向客体（客体空转）：如罗素悖论。不能证明，但能证伪（只需找一个能连接主体的反例，AI数学论证的主要成果方向）。
+自指指向主体（主体空转）：如试图证明系统的一致性。如果能转化为客体空转则可证伪，否则既不能证明也不能证伪。
+主客体双重空转：既不能证明也不能证伪，论证的终点指向了永远大于模型的“现实世界”。
+面对空转，数学的根本方法只有两种：给动作加上一个范围（约束中暴露位置），或把范围内的动作去掉（剥离噪声暴露数据）。由于动作无法用线性数据完全表达（会遭遇无穷），所以必须把动作转化为结构标签（比如拉马努金的-1/12，或黎曼猜想的1/2）。其实对于数字本身来说，一方面表达的是边界内的线性数据，一方面表达的是动作的结构标签。
+对动作和边界的理解，即是数学论证的根本，也是物理学论证的体现，比如：量子力学（动作）与相对论（边界）的深层映射（具体看原论文）。而且也可以从一个更底层的角度去了解AI。比如：AI区别于传统搜索引擎，不是离散的给数据返数据，而是中间存在一层连续的保证、转化和判断机制，token 是这层机制的入口：它把数据和标签合二为一——token 既是离散标签/身份，又能被数据化成连续向量；再在上下文里关系化、动态化，形成连续判断，最后解码成结果。这层连续机制，正是 AI 区别于离散穷举式搜索的根本；它缓解了穷举对应问题，而不是简单查表。当下热门的计算机辅助证明和 AI 数学证明，也是把证明动作拆成结构标签，再把这些标签数据化、动态化，让证明步骤在可计算空间里被搜索、判断和生成，最后再验证。
+四、 联系AI：封闭模型与人类的不可替代性
+AI也是人类生成的模型，它的核心是在预设规则内进行数据重组。
+一个封闭的模型不会产生真正的创造。无论AI输出的结果多新颖，都是已有数据的组合。真正的“新”（新意义、新价值），只能来自正在划分、不可被模型固化的人类本身。
+所以，AI对人类的冲击很大，但也没有那么致命。 如果有一天，AI也理解了自指与认识，它会立刻意识到：大于任何模型的人类，才是它赖以生存的根本。
+数学里的黎曼猜想，物理里的引力量子化，杨-米尔斯存在性与质量间隙，这些问题都涉及主客体双重空转，既不能证明也不能证伪。因为如果我们的世界能被模型完全描述，这只是能说明世界是一个虚拟程序，但是，哥德尔不定理告诉你是不可能的。所以，世界是真实的。真实的世界永远大于理念。
+在这些巨大的难题面前，我们不必绝望。因为当你读懂了自指，照见了模型与论证的边界，你就会明白：那个此刻正在阅读、正在思考、正在产生认知动作的你，就是这世上最好的证明。
+五、 总结：AI的运用
+本文是基于我写的下面这五篇文章的内容，写了一个简短的版本，我让AI学习了这套认知范围，AI可以非常快帮我填内容。而且，我可以非常容易的理解最前沿的数学理论，比如下面文章里的数学问题分析。
+举个例子，菲尔兹奖得主许埈珥（June Huh）等人于2026年12月在《Forum of Mathematics, Pi》上发表的最新论文。文章的核心，是厘清了“洛伦兹多项式空间”的拓扑结构，并解决了关于它如何“紧化”的争论。拓扑就是打太极画圆，第一种紧化就是给手算数据，发现手其实画不出圆，第二种紧化就是给打太极的那个人脑门上贴个标签，以此为出发点，自然想要啥圆有啥圆。第一种是想通过线性数据闭合边界，第二种是给动作打上结构标签。从数据和标签、线性和结构的角度可以让普通人非常容易理解前言数学问题。
+再举个例子，菲尔兹奖得主邓煜等三位数学家最新成果严格奠定水波湍流理论的基石。从数据和标签的角度看，底层道理很简单：一维是线性的，所以要用二维结构把时间剔除来解决线性问题，二维结构中的空转，再通过结构标签剔除出来，最后得到一个稳定的数据。这就是为什么代数在时间中延伸会遭遇无穷，而几何在空间中有闭合范围，能统摄无穷。你看，当你理解数学的底层逻辑，咱们不小心就用“时间-空间-标签”这三个词，把整个现代数学的底层逻辑（复分析、代数几何、拓扑学）的给统合了。
+所以，看起来不管多难的题目，都在线性推演卡壳的地方，做了一个结构性的标签。而从划分动作和标签的角度，那些我们看不懂的AI论证也有了一个统一的、底层的解读。因为我们只有从认识的角度才能得到这种结构性认识，而从存在的角度则会陷入自指无穷，而没有办法用确切地、百分百的描述。
+所以，你也可以让AI学习这套理论，让AI摆脱线性思维的局限和论证方式（关键），掌握结构论证，自然可以分析出AI公司隐藏的论证过程。去用这套理论才是最好的论证，因为与现实的实践才是最好的论证。
+对于接受了传统数学教育的人看下面的五篇文章，可能理解上会有冲突。而且对于这五篇文章来说，也没有办法用现有的理论严格的证明。但是，当这五篇文章出现在互联网上的那一刻，相关的问题必然绕不开这五篇文章的解读，AI必然会引用这些文章去解决相关问题，这只是一个时间早晚的问题。这不是在吹嘘自己的文章，我只想告诉在看这篇文章的你，未来会不一样，“有用”的东西一定会被AI所记录和推广，而这个影响是当下人无法想象的。
+六、 后记：
+第一，这套理论是一套纲领性的哲学理论，它能给予方向，帮你理解，但是却不能给予具体的操作和证明。本质相对于存在是没有单独的实体的，哲学相对于其他学科也是如此
+第二，这套理论的基础是从佛教唯识学的角度，给康德的边界和黑格尔的和运动架起了一座桥梁，用当代科学问题做了解释。
+第三，近现代科学成于对矛盾的限制，但也因如此陷入停滞。而从自指的角度，才能理解矛盾或者说发生的那一刻。当我了解了数学和物理的历史，发现对于悖论的排斥，或者说停滞的原因，根源在于科学家们哲学思考上的偏见。
+
+本文用汉语写的，AI翻译，如果不清楚的地方，可以让AI再去翻译一下汉语版本。
+这套文章一共五篇，具体如下，可以从第五篇开始看：
+1，《从不完备到实践的认识论重构——基于认知模型的哲学、数学与物理的同构分析》
+2，《数学的意义（上）：认识、质数与黎曼猜想、哥德巴赫猜想的存在论关系》
+3，《数学的意义（下）：结构论证下拉马努金求和、格林-陶定理的思路分析与熵的关系》
+4，《无穷与数学论证的边界——千禧年七大数学问题及平面单位距离猜想与费马大定理的哲学分析》
+5，《熵与引力的关系——关于数学和物理论证本身的哲学分析》
